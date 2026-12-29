@@ -6,7 +6,7 @@ The standard FlashProve 2 verifier accepted two proofs covering 13 distinct prom
 
 ![Prompt limits of Hallmark zkProbe and this experiment](coverage.png)
 
-[**Read the discussion draft**](Discussion.md) · [Integration guide](INTEGRATION.md) · [Evidence and timings](validation/RESULTS.md) · [Score intervals](intervals.md)
+[**Join the Hallmark discussion**](https://github.com/OpenLabAIVerification/hallmark/discussions/220) · [Integration guide](INTEGRATION.md) · [Evidence and timings](validation/RESULTS.md) · [Score intervals](intervals.md)
 
 ## Verify both proofs on CPU
 
