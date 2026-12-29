@@ -1,0 +1,30 @@
+Linux x86_64 3.14.4
+Verified replay ZIP SHA-256 a3def5c8c607d084f56240f09a2490148cb9e942e85cb7a1baabc616a6d3b495
+<temporary-build>/rustc-nightly-x86_64-unknown-linux-gnu.tar.xz: OK
+<temporary-build>/rust-std-nightly-x86_64-unknown-linux-musl.tar.xz: OK
+rustc 1.95.0-nightly (6a979b3e3 2026-02-26)
+binary: rustc
+commit-hash: 6a979b3e32522049d0acb4a47f7ae44b7c8abfd5
+commit-date: 2026-02-26
+host: x86_64-unknown-linux-gnu
+release: 1.95.0-nightly
+LLVM version: 22.1.0
+e98c3f9f912cbca84e583b31ed786a2fa10071f2521ac87007b96490c2f4cfae  <temporary-build>/source/verifier/target/release/verifier
+PASS matches published x86_64-v3/verifier
+<temporary-build>/source/verifier/target/release/verifier: OK
+build 65.572 seconds
+Header only. Confirmed exact BF16 frame and probe settings, no proof or enrollment checked.
+Local program and tables checked cc83330e533e73c194721a9ef933bfffdc969b71b862c01d2fbf813b05484a0b expected {'short': [0, 1, 1, 0, 1, 1, 0, 0], 'boundary': [0, 1, 1, 1, 0, 1, 0, 1]}
+index proof 967dd9b5a17dfde004f17215810cbdc42f3675db21d5aa24a8dbacd096356116 YES: 0 bytes, 2 checks, 0 requests, 1.4 s
+index ranges 13386fa4886cd204061eb7a80b9979f3b9f0a49f9160b8f0abe0e7c439c84e56 YES: 0 bytes, 1 checks, 0 requests, 0.4 s
+index guard cf5805b1017370232f88feba1c6b103667d8e580572840abf084f59960f6c7c1 YES: 0 bytes, 1 checks, 0 requests, 0.3 s
+Component proofs, twin opening and links accepted. Stack IDs are prover-supplied.
+short YES: 6388482 bytes, 4 checks, 8 requests, 0.1 s [0, 1, 1, 0, 1, 1, 0, 0]
+boundary YES: 6392642 bytes, 4 checks, 8 requests, 0.1 s [0, 1, 1, 1, 0, 1, 0, 1]
+Confirmed rejection short crossed callers request 0 does not lead to the batch's root
+Confirmed rejection short inconsistent decision request 1 has other bits
+Confirmed rejection boundary crossed callers request 0 does not lead to the batch's root
+Confirmed rejection boundary inconsistent decision request 1 has other bits
+PASS 16/16 attention words, G=0 and piece clear throughout, 2/2 crossed caller files and 2/2 inconsistent decisions rejected.
+replay 3.545 seconds
+Linux and Windows agree on both batches, 23 file hashes, all three index seals and all four controls.

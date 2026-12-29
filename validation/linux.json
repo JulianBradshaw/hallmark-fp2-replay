@@ -1,0 +1,288 @@
+{
+  "verifier": "e98c3f9f912cbca84e583b31ed786a2fa10071f2521ac87007b96490c2f4cfae",
+  "program": "cc83330e533e73c194721a9ef933bfffdc969b71b862c01d2fbf813b05484a0b",
+  "scope": "Prover-supplied stack IDs, no independent enrollment",
+  "references": {
+    "short": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "boundary": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "results": {
+    "short": {
+      "batch": "2c7eaa98be2ba2f674a674b9d3af54d06cf5922abf384e38378f76c230d6b57a",
+      "verdict": "YES: 6388482 bytes, 4 checks, 8 requests, 0.1 s",
+      "program": "cc83330e533e73c194721a9ef933bfffdc969b71b862c01d2fbf813b05484a0b",
+      "grades": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "words": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "seconds": 0.24774281100000906,
+      "decoded": [
+        {
+          "users": 10,
+          "bit": 0
+        },
+        {
+          "users": 17,
+          "bit": 1
+        },
+        {
+          "users": 22,
+          "bit": 1
+        },
+        {
+          "users": 14,
+          "bit": 0
+        },
+        {
+          "users": 62,
+          "bit": 1
+        },
+        {
+          "users": 62,
+          "bit": 1
+        },
+        {
+          "users": 62,
+          "bit": 0
+        },
+        {
+          "users": 62,
+          "bit": 0
+        }
+      ]
+    },
+    "boundary": {
+      "batch": "78e07892da42bbce4e903637f31186246f6b1b44bb729b366edbcb7dbd9d9806",
+      "verdict": "YES: 6392642 bytes, 4 checks, 8 requests, 0.1 s",
+      "program": "cc83330e533e73c194721a9ef933bfffdc969b71b862c01d2fbf813b05484a0b",
+      "grades": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "words": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "seconds": 0.2487228119999969,
+      "decoded": [
+        {
+          "users": 10,
+          "bit": 0
+        },
+        {
+          "users": 17,
+          "bit": 1
+        },
+        {
+          "users": 22,
+          "bit": 1
+        },
+        {
+          "users": 1021,
+          "bit": 1
+        },
+        {
+          "users": 1021,
+          "bit": 0
+        },
+        {
+          "users": 1021,
+          "bit": 1
+        },
+        {
+          "users": 1021,
+          "bit": 0
+        },
+        {
+          "users": 1021,
+          "bit": 1
+        }
+      ]
+    }
+  },
+  "digests": {
+    "ids": "f8474bcc68657b31bebf4bb89452abd7761bae614509c8ffd198134f6955f5a2",
+    "twin.openings": "fb96dcb199eedbcb5a3bbdb27905b918ac3fbf595186ad8f013484b6e08a43cf",
+    "seals/proof.seal": "967dd9b5a17dfde004f17215810cbdc42f3675db21d5aa24a8dbacd096356116",
+    "seals/ranges.seal": "13386fa4886cd204061eb7a80b9979f3b9f0a49f9160b8f0abe0e7c439c84e56",
+    "seals/guard.seal": "cf5805b1017370232f88feba1c6b103667d8e580572840abf084f59960f6c7c1",
+    "seals/link.seal": "13386fa4886cd204061eb7a80b9979f3b9f0a49f9160b8f0abe0e7c439c84e56",
+    "seals/guard-link.seal": "cf5805b1017370232f88feba1c6b103667d8e580572840abf084f59960f6c7c1",
+    "keep/weights.names": "7d488d9ca2c1f73a1ef0fbb805e1797cf044a7a8befa69ebd346c05cea33b781",
+    "keep/safeguard.names": "c2c67607e3cdf0fa4a68286b20794962dc54e115b86a53e22398fc1f958fd914",
+    "keep/root.names": "504ff090bea122bd29ce17a1a7458776069329d0ce665dccbcaa9e354736a5b3",
+    "keep/twin.names": "7d488d9ca2c1f73a1ef0fbb805e1797cf044a7a8befa69ebd346c05cea33b781",
+    "keep/weights.proof": "9adf920988b5fd7923adcd422ad8d89f15137a81f293cdcacc2fc742faddd9ae",
+    "keep/safeguard.proof": "11016027334cb21c078a0366f6fc5bc0d29df17be8ff9e77c116c963fc4d2426",
+    "keep/root.proof": "f52e65c5923ebf6d58f6cbf2f6b3e38b399f2324876364fa138e619bf55bc54f",
+    "keep/twin.proof": "b474c03963f07b3fb9d442214534f7b88b1e9ee7581fa5dddb27e2d0a49fc25a",
+    "keep/weights.link": "9a606027156ed8e6b04c41d845ae748e57f0d4a3a800ecff8fbb3735f7c796a6",
+    "keep/safeguard.link": "fecd7475b7f84d6941c49b5f570949d761e996747919385faecc2bb7093b6c9a",
+    "boundary.receipts": "a226b718c619048d043c6a772b293349e87f6779bcc8897d13c76684260d5357",
+    "boundary.openings": "5f269c65454e91fde8ff8e7fe79d2746f426e170e4c8c539e5a4d814fefd0d08",
+    "boundary.proof": "c4b80c402183101e410be254a6be8972f9cfb0c23f0263593109c413df69944d",
+    "short.receipts": "9e3cc261a872521b806ac8db0bd6f736fb3d6f552270e67790eb6e3754824dc8",
+    "short.openings": "b1fdb15dede655e9e575716b11c4903df2445a4c1b401cd8087dda6e1ef1dbaa",
+    "short.proof": "e11c0b18b5d4942cdcc306569f51d729ff4fabf80b872875c16804f543315afb"
+  },
+  "indexes": {
+    "proof": "967dd9b5a17dfde004f17215810cbdc42f3675db21d5aa24a8dbacd096356116",
+    "ranges": "13386fa4886cd204061eb7a80b9979f3b9f0a49f9160b8f0abe0e7c439c84e56",
+    "guard": "cf5805b1017370232f88feba1c6b103667d8e580572840abf084f59960f6c7c1"
+  },
+  "component_seconds": 2.3974408760000046,
+  "controls": [
+    {
+      "batch": "short",
+      "case": "crossed callers",
+      "reason": "request 0 does not lead to the batch's root"
+    },
+    {
+      "batch": "short",
+      "case": "inconsistent decision",
+      "reason": "request 1 has other bits"
+    },
+    {
+      "batch": "boundary",
+      "case": "crossed callers",
+      "reason": "request 0 does not lead to the batch's root"
+    },
+    {
+      "batch": "boundary",
+      "case": "inconsistent decision",
+      "reason": "request 1 has other bits"
+    }
+  ],
+  "crossed_callers_rejected": 2,
+  "inconsistent_decisions_rejected": 2
+}
